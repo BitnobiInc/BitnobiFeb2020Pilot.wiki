@@ -2,7 +2,7 @@
 - [[Start and Stop Bitnobi]]
 - [[Configuring Federated Bitnobi]]
 - [[Backup and Restore]]
-- [[Configuring Google Authentication]]
+- [[Configure Google Authentication]]
 
 
 
