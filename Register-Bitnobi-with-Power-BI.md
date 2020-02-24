@@ -28,6 +28,6 @@ Direct your browser into your Bitnobi page, and sign in as administrator
   * select `Appliction Type` as ` Powerbi`,
   * enter the `Client Id` created during Power BI registration (e.g. bca46937-a3ad-4e4c-8b12-53666d7f125f)
   * enter `Client Secret` created during Power BI registration (e.g. GlMY2fPcSlOkUtD4WKizoBqu8xrhpVTjtN1bilghNlA=)
-
+* press the `Submit` button.
 
 
