@@ -22,4 +22,12 @@ Direct your browser to `https://portal.azure.com` and login as same user as in s
 
 ### 3. Enter Power BI Credentials into Bitnobi
 Direct your browser into your Bitnobi page, and sign in as administrator
+* navigate to the `Admin` section in the left navbar and select `Application Registrations`. This 
+* click the `New` button and you will be presented with a `Edit Application Registrations` dialog. Enter the following:
+  * `Name` and `Description`,
+  * select `Appliction Type` as ` Powerbi`,
+  * enter the `Client Id` created during Power BI registration (e.g. bca46937-a3ad-4e4c-8b12-53666d7f125f)
+  * enter `Client Secret` created during Power BI registration (e.g. GlMY2fPcSlOkUtD4WKizoBqu8xrhpVTjtN1bilghNlA=)
+
+
 
