@@ -1,8 +1,12 @@
 **[[HOME|Home]]** > **[[Administration|Bitnobi Administration]]**
 - [[Start and Stop Bitnobi]]
-- [[Configuring Federated Bitnobi]]
-- [[Backup and Restore]]
+- [[Configure Azure AD Authentication]]
+- [[Configure GitHub Authentication]]
 - [[Configure Google Authentication]]
+- [[Register Bitnobi with Power BI]]
+- [[Configure Federated Bitnobi]]
+- [[Backup and Restore]]
+
 
 
 
