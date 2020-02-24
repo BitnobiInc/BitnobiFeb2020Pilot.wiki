@@ -10,7 +10,7 @@ Direct your browser to `https://dev.powerbi.com/apps/` and log in as a global ad
   * for `Redirect URL` enter some valid URL (e.g. https://bitnobi.com/). Currently this field is not used.
   * for `API access` press the "Select all" button.
   * finally press the `Register` button.
-* when registration is complete, you will be presented with an `Application ID` and `Application secret`. You will need these values for entering into Bitnobi, but they will be available again in a later step.
+* when registration is complete, you will be presented with an `Application ID` and `Application secret`. You will need these values for entering into Bitnobi, so make a temporary copy somewhere.
 
 
 ### 2. Grant Access in Azure AD
@@ -20,4 +20,6 @@ Direct your browser to `https://portal.azure.com` and login as same user as in s
 * click on API permissions in left sidebar
 * click on button `Grant admin consent for Bitnobi Inc.`, then press `Yes`
 
+### 3. Enter Power BI Credentials into Bitnobi
+Direct your browser into your Bitnobi page, and sign in as administrator
 
