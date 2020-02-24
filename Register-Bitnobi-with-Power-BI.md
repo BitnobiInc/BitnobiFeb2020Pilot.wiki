@@ -1,0 +1,24 @@
+Before Bitnobi can export data to Power BI, your particular instance of Bitnobi needs to be registered with Microsoft and some credentials need to be generated. Please note that a Microsoft account with Global Admin privilege is needed to set API permissions. The steps are described below:
+
+1. Login to the Power BI Developer Web site
+Direct your browser to `https://dev.powerbi.com/apps/` and log in as a global admin for your organization
+* you will be sent to a section labelled *Step 1:*. Select `Sign in with your existing account` then press `Next`.
+* section *Step 2: * will now open up. fill: 
+  * an `Application Name`. e.g. `Bitnobi test`
+  * select the `Application Type` as "Server-side web application"
+  * for `Home Page URL` enter some valid URL (e.g. https://bitnobi.com/). Currently this field is not used.
+  * for `Redirect URL` enter some valid URL (e.g. https://bitnobi.com/). Currently this field is not used.
+  * for `API access` press the "Select all" button.
+  * finally press the `Register` button.
+* when registration is complete, you will be presented with an `Application ID` and `Application secret`. You will need these values for entering into Bitnobi, but they will be available again in a later step.
+
+
+
+Go to https://portal.azure.com, login as same user
+
+Go to Azure Active Directory
+click on `App registrations` in left sidebar
+you should see your app there., and click on your registered Application 
+
+click on API permissions in left sidebar
+click on button `Grant admin consent for Bitnobi Inc.`, then press `Yes`
