@@ -1,4 +1,4 @@
-Before Bitnobi can export data to Power BI, your particular instance of Bitnobi needs to be registered with Microsoft and some credentials need to be generated. Please note that a Microsoft account with Global Admin privilege is needed to set API permissions. The steps are described below:
+Before Bitnobi can export data to Power BI, your deployment of Bitnobi needs to be registered with Microsoft and some credentials need to be generated. Please note that a Microsoft account with Global Admin privilege is needed to set API permissions. The steps are described below:
 
 ### 1. Login to the Power BI Developer Web site
 Direct your browser to `https://dev.powerbi.com/apps/` and log in as a global admin for your organization
