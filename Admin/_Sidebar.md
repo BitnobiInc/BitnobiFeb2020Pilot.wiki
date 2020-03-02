@@ -6,6 +6,7 @@
 - [[Register Bitnobi with Power BI]]
 - [[Configure Federated Bitnobi]]
 - [[Backup and Restore]]
+- [[Upgrading Bitnobi]]
 
 
 
