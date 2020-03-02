@@ -1,7 +1,12 @@
-### 1. Halt Bitnobi
-Change to the directory where Bitnobi is installed. In our Azure VM creation example, this was `/datadrive/bitnobi`
+### 1. Backup Bitnobi
+Change to the directory where Bitnobi is installed. In our Azure VM creation example, this was `/datadrive/bitnobi`. It is recommended that you backup the current state of Bitnobi just to be safe:
+```
+sudo ./backup-bitnobi.sh
+```
+This will create a new xxx.tar.gz file in your backup directory.
 
 ### 2. Pull updated docker images
+
 
 ### 3. Run Migration
 
