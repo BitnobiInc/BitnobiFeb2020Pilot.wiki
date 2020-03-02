@@ -14,7 +14,7 @@ If your Bitnobi installation does not have a `migrate-bitnobi-be.sh` command, ex
 ```
 docker run --name temp-container-name bitnobi-backend /bin/true
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/migrate-bitnobi-be.sh .
-docker stop temp-container-name
+docker rm temp-container-name
 ```
 Now run the migration command:
 ```
