@@ -103,8 +103,8 @@ change the datatype for numeric columns, especially if you plan to use this colu
 * typically a Data Mover element is placed before a Join or Union element to allow merging data across servers. 
 
 ## Group
-* groups rows that have the same values into summary rows, like "find the number of customers in each country". An aggregate function (count, max, min, sum, avg) is used to group the result-set by one or more columns.
-* in the properties pane, select the columns that you wish to group by, then an aggregation functions and the column to aggregate. 
+* groups rows that have the same values into summary rows, and do some statistic on each group. For example "find the number of customers in each country". An aggregate function (max, min, sum, avg) is applied against a specific numeric column to generate statistics. 
+* in the properties pane, select the columns that you wish to group by, then an aggregation function and the numeric column to aggregate. The "count" function does not aggregate a column, it just counts the number of entries in each group.
 * for example if you have a dataset listing customers along with a country column, then you can find the number of customers in each country if you GroupBy "Country" and select the aggregation function "count", the result will be a dataset with the columns "Country" and "count". 
 * If you have a dataset listing customer transactions with columns for "timestamp", "product", "Customer name", "amount", you can find the average sale per customer by doing a GroupBy "Customer name", select aggregation function "avg" and field "amount".
 
