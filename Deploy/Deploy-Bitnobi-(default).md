@@ -74,6 +74,10 @@ Change to directory that is mounted on a drive >= 60GB. In our Azure VM creation
 ```
 cd /datadrive
 ```
+Alternatively if you primary partition has adequate space you could just do this in your home directory:
+```
+cd ~
+```
 
 You can now extract the Bitnobi scripts from the bitnobi-backend  docker image by temporarily mounting a container:
 ```
