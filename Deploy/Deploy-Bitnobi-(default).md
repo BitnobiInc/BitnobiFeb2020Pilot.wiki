@@ -74,7 +74,7 @@ Change to directory that is mounted on a drive >= 60GB. In our Azure VM creation
 ```
 cd /datadrive
 ```
-Alternatively if you primary partition has adequate space you could just do this in your home directory:
+Alternatively if your primary partition has adequate space you could just do this in your home directory:
 ```
 cd ~
 ```
